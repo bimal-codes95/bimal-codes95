@@ -23,7 +23,7 @@ My interests span Artificial Intelligence, Machine Learning, Quantitative Engine
 
 ---
 
-## 🧠 Technical Interests & High-Growth Technologies
+## 🧠 Technologies I’m Learning, Building & Working With**
 
 ### Artificial Intelligence & Machine Learning
 - Artificial Intelligence
